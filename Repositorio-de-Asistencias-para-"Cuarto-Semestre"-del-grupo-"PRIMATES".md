@@ -1,4 +1,4 @@
-                                                              BIENVENIDOS A NUESTRA "WIKI"
+                                                    BIENVENIDOS A NUESTRA "WIKI"
 ![repository-open-graph-template](https://user-images.githubusercontent.com/111594677/232668817-8e98b10a-384f-4730-a592-ff342a4272ca.png)
 ## Lenguajes:
 
